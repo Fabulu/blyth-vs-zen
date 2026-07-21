@@ -1,0 +1,19 @@
+{
+  "work": "poetry",
+  "work_title": "Poetry and Zen (Letters and Uncollected Writings)",
+  "translator": "R. H. Blyth",
+  "canonical": "CBETA Zen corpus (Xinxin Ming, Cheng-tao ke and related)",
+  "total_cases": 7,
+  "note": "Poetry and Zen: Letters and Uncollected Writings (Hokuseido Press). Denominator basis: the recon slice b8 examined 39 passages, 32 out of scope, leaving 7 in-scope loci: two grounded divergences, one candidate, and four faithful controls. IMPORTANT: the b8 ledger's printed pages are a parse artifact (the recon stamped page 31 across a block of rows), so the two divergences here carry their printed page as UNVERIFIED rather than a faked pin. The Chinese runs and the attested bands are grounded; only the page pin is withheld.",
+  "rows": [
+    { "case_no": 1, "verdict": "divergence",
+      "terms": [ { "term": "是非", "reading": "right and wrong", "family": "C", "severity": "mild", "layer": "construal", "blyth": "this and that", "page": "unverified", "band": ["as soon as right and wrong arise, the mind is thrown into confusion"], "appendix_slug": "right-wrong-or-this-that" } ] },
+    { "case_no": 2, "verdict": "divergence",
+      "terms": [ { "term": "體", "reading": "what something is in itself", "family": "B", "severity": "mild", "layer": "construal", "blyth": "the Real Self", "page": "unverified", "band": ["what something is in itself", "its essential constitution", "substance, as contrasted with function", "body, in the sense of a thing's constituting form"], "appendix_slug": "substance-or-real-self" } ] },
+    { "case_no": 3, "verdict": "candidate" },
+    { "case_no": 4, "verdict": "faithful" },
+    { "case_no": 5, "verdict": "faithful" },
+    { "case_no": 6, "verdict": "faithful" },
+    { "case_no": 7, "verdict": "faithful" }
+  ]
+}

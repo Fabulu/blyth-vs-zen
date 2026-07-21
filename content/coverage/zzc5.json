@@ -1,0 +1,20 @@
+{
+  "work": "zzc5",
+  "work_title": "Twenty-Five Zen Essays, Volume 5",
+  "translator": "R. H. Blyth",
+  "canonical": "CBETA Zen corpus (Mumonkan T48n2005 and related)",
+  "total_cases": 9,
+  "note": "Zen and Zen Classics Volume 5, Twenty-Five Zen Essays (Hokuseido Press, 1962). Denominator basis: the oeuvre recon slice b1b5 examined 82 passages across Volumes 1 and 5 (BTU-00458..00487 for Vol 5); 58 were out of scope and 19 were faithful controls across the two volumes. The in-scope loci for Vol 5 are carried here: one grounded divergence (the water buffalo of Mumonkan case 38, reprinted here as \"cow\"), and the faithful controls as counted rows (allocated 8 of the slice's 19 faithful to Vol 5 by its BTU range, an editorial split noted for transparency).",
+  "rows": [
+    { "case_no": 1, "verdict": "divergence",
+      "terms": [ { "term": "水牯牛", "reading": "a water buffalo", "family": "D", "severity": "major", "layer": "construal", "blyth": "a cow", "page": "44", "band": ["a water buffalo", "the water buffalo"], "note": "The Mumonkan case 38 line reprinted: \"It's like a cow that passes by a window.\" The buffalo becomes a cow, as in the Mumonkan; the same author's Volume 3 carries his own faithful \"Water Buffalo\" (p.31)." } ] },
+    { "case_no": 2, "verdict": "faithful" },
+    { "case_no": 3, "verdict": "faithful" },
+    { "case_no": 4, "verdict": "faithful" },
+    { "case_no": 5, "verdict": "faithful" },
+    { "case_no": 6, "verdict": "faithful" },
+    { "case_no": 7, "verdict": "faithful" },
+    { "case_no": 8, "verdict": "faithful" },
+    { "case_no": 9, "verdict": "faithful" }
+  ]
+}

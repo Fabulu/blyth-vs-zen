@@ -1,0 +1,16 @@
+{
+  "name": "blyth-vs-zen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blyth vs. Zen — an evidence-first audit of R. H. Blyth's Mumonkan. Self-contained Node generator; zero runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "canonical": "node tools/build-canonical.mjs",
+    "validate": "node validate.mjs",
+    "test": "node --test test/",
+    "build": "node tools/build-canonical.mjs && node validate.mjs && node build.mjs",
+    "serve": "node -e \"process.stdout.write('Serve with: npx http-server dist -p 8791  (or python -m http.server 8791 -d dist)\\n')\""
+  },
+  "comment": "No deploy script exists BY DESIGN. Deploy is GATED on user review.",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,40 @@
+{
+  "note": "The five families of alteration (CONSOLIDATED_FINDINGS.md §3). Families are DATA: a new oeuvre finding declares one of these keys in its coverage row, and a new family would be a data addition here, not a template change. The members shown on the families page are gathered from the coverage ledgers at build time, so the roster is never hand-maintained.",
+  "families": [
+    {
+      "key": "A",
+      "name": "Non-translation and transliteration",
+      "subtitle": "the Mu archetype",
+      "definition": "Where the dictionary attests an English reading and Blyth prints an untranslated Japanese sound. An untranslated transliteration where the dictionary attests an English reading is never faithful: the answer of a Chinese master is delivered as a Japanese cipher and the English demoted or discarded.",
+      "archetype_slug": "mu-or-the-word-no"
+    },
+    {
+      "key": "B",
+      "name": "Reification and register import",
+      "subtitle": "persons and imperatives turned into metaphysical Selves",
+      "definition": "Persons, faces, and plain imperatives turned into capitalized metaphysical Selves, essences, and Christian registers; the concrete and domestic dissolved into the abstract and devotional.",
+      "archetype_slug": "original-face-or-original-self"
+    },
+    {
+      "key": "C",
+      "name": "Valence and force reversal",
+      "subtitle": "a reprieve becomes a beating",
+      "definition": "The attested force of the phrase reversed: a reprieve becomes a beating, a failure state becomes a virtue, an epistemic verb becomes an ontological one.",
+      "archetype_slug": "reprieve-or-beating"
+    },
+    {
+      "key": "D",
+      "name": "Wrong concrete referent",
+      "subtitle": "the cypress becomes an oak",
+      "definition": "The koan's concrete object replaced by a different object. These koans work by irreducible concreteness; the concreteness survives, pointing at the wrong thing.",
+      "archetype_slug": "oak-or-cypress"
+    },
+    {
+      "key": "E",
+      "name": "Dropped load-bearing element",
+      "subtitle": "a graph the case turns on, silently absent",
+      "definition": "A graph the case turns on, silently absent from the English. These are the mild findings: real, band-grounded, and marked mild, never inflated.",
+      "archetype_slug": "wondrous-mind-or-secret-essence"
+    }
+  ]
+}

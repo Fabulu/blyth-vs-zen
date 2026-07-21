@@ -1,0 +1,26 @@
+{
+  "work": "zzc1",
+  "work_title": "A History of Zen, Volume 1 (From the Upanishads to Huineng)",
+  "translator": "R. H. Blyth",
+  "canonical": "CBETA Zen corpus (Platform Sutra T48n2008 and related)",
+  "total_cases": 13,
+  "note": "Zen and Zen Classics Volume 1 (Hokuseido Press, 1960). Denominator basis: the oeuvre recon slice b1b5 examined 82 passages across Volumes 1 and 5 (BTU-00001..00052 for Vol 1), of which 58 were out of scope (ordinary narration, not gradable Zen-term renderings) and 19 were faithful controls across the two volumes. The in-scope loci for Vol 1 are carried here: the grounded divergences in full, and the faithful controls as counted rows (allocated 11 of the slice's 19 faithful to Vol 1 by its BTU range, an editorial split noted for transparency). Out-of-scope narration is excluded from the denominator, as in the Mumonkan ledger.",
+  "rows": [
+    { "case_no": 1, "verdict": "divergence", "case_slug": "illusion-or-salvation",
+      "terms": [ { "term": "煩惱即菩提", "reading": "afflictions are awakening", "family": "B", "severity": "major", "layer": "construal", "blyth": "illusion is salvation", "page": "116", "band": ["afflictions are awakening", "troubles are awakening"], "case_slug": "illusion-or-salvation" } ],
+      "faithful": [ { "term": "凡夫即佛", "blyth": "An ordinary man is a Buddha", "page": "116", "note": "The paired clause in the very same line is rendered squarely inside its sense, which is what makes the recast of the second clause a choice." } ] },
+    { "case_no": 2, "verdict": "divergence",
+      "terms": [ { "term": "摩訶般若", "reading": "the great perfection of wisdom", "family": "A", "severity": "mild", "layer": "construal", "blyth": "Makahannya", "page": "69", "band": ["the great perfection of wisdom"], "appendix_slug": "makahannya-power-of-wisdom" } ] },
+    { "case_no": 3, "verdict": "faithful" },
+    { "case_no": 4, "verdict": "faithful" },
+    { "case_no": 5, "verdict": "faithful" },
+    { "case_no": 6, "verdict": "faithful" },
+    { "case_no": 7, "verdict": "faithful" },
+    { "case_no": 8, "verdict": "faithful" },
+    { "case_no": 9, "verdict": "faithful" },
+    { "case_no": 10, "verdict": "faithful" },
+    { "case_no": 11, "verdict": "faithful" },
+    { "case_no": 12, "verdict": "faithful" },
+    { "case_no": 13, "verdict": "faithful" }
+  ]
+}

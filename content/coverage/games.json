@@ -1,0 +1,21 @@
+{
+  "work": "games",
+  "work_title": "Games Zen Masters Play",
+  "translator": "R. H. Blyth",
+  "canonical": "CBETA Zen corpus (Zhaozhou, Dongshan records and related)",
+  "total_cases": 8,
+  "note": "Games Zen Masters Play (New American Library / Mentor, 1976), a posthumous selection of Blyth's writings. Denominator basis: the recon slice b7 examined 98 passages, the large majority out of scope (an anthology of paraphrased ploys and reprinted koans). Carried here are the two grounded divergences that recur from the Mumonkan or belong to the milds, plus six faithful controls. The recon also recorded two milder divergences in the paraphrase stratum (a paste-cake rendered \"buns,\" and the \"True Man of No Title\" for 無位真人) that sit near the band's edge and are not carried as counted rows.",
+  "rows": [
+    { "case_no": 1, "verdict": "divergence",
+      "terms": [ { "term": "庭前柏樹子", "reading": "the cypress tree in the courtyard", "family": "D", "severity": "major", "layer": "construal", "blyth": "The oak tree in the (temple) front garden", "page": "154", "band": ["the cypress tree in the courtyard", "the courtyard cypress", "the juniper tree before the hall"], "case_slug": "oak-or-cypress" } ] },
+    { "case_no": 2, "verdict": "divergence",
+      "terms": [ { "term": "麻三斤", "reading": "three catties of hemp", "family": "D", "severity": "mild", "layer": "construal", "blyth": "Three pounds of flax", "page": "135", "band": ["three catties of hemp", "three pounds of hemp"], "appendix_slug": "flax-or-hemp" } ] },
+    { "case_no": 3, "verdict": "faithful",
+      "faithful": [ { "term": "乾屎橛", "blyth": "a shit-wiping stick", "page": "138", "note": "As in the Mumonkan, Blyth prints the coarse koan-object at full strength where a gentler hand would reach for a euphemism." } ] },
+    { "case_no": 4, "verdict": "faithful" },
+    { "case_no": 5, "verdict": "faithful" },
+    { "case_no": 6, "verdict": "faithful" },
+    { "case_no": 7, "verdict": "faithful" },
+    { "case_no": 8, "verdict": "faithful" }
+  ]
+}
